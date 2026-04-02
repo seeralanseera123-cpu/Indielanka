@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IndieLanka | Sri Lanka's Independent Film & Script Platform</title>
+    <meta name="description" content="IndieLanka is the first platform for independent filmmakers in Sri Lanka. Watch short films, upload scripts, and join technical crews. இலங்கையின் சுயாதீன கலைஞர்களுக்கான முதல் தளம்.">
+    <meta name="keywords" content="IndieLanka, Sri Lanka Cinema, Independent films Sri Lanka, Tamil short films, Script writing Sri Lanka, Actors wanted Sri Lanka, Sankeerth, Short films Batticaloa, Lankan Indie Cinema">
+    <meta name="author" content="Sankeerth">
+
+    <meta property="og:title" content="IndieLanka - The New Face of Lankan Cinema">
+    <meta property="og:description" content="Join the revolution of independent filmmaking in Sri Lanka. Upload your film today!">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=500">
+    <meta property="og:url" content="https://indielanka.com">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* LANGUAGE TOGGLE SYSTEM */
+        .lang-en { display: none !important; }
+        .show-en .lang-en { display: inline-block !important; }
+        .show-en .lang-ta { display: none !important; }
+        
+        body { background-color: #0f172a; color: white; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        .hero-gradient { background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 1)), url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&q=80'); background-size: cover; background-position: center; }
+        .nav-blur { background: rgba(15, 23, 42, 0.9); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body id="main-body">
+
+    <nav class="flex items-center justify-between px-6 md:px-12 py-5 nav-blur border-b border-slate-800 sticky top-0 z-50">
+        <h1 class="text-2xl font-black text-red-600 italic tracking-tighter">INDIE<span class="text-white">LANKA</span></h1>
+        
+        <ul class="hidden lg:flex space-x-8 text-[11px] font-bold uppercase tracking-widest">
+            <li><a href="index.html" class="hover:text-red-500 transition"><span class="lang-ta">முகப்பு</span><span class="lang-en">Home</span></a></li>
+            <li><a href="films.html" class="hover:text-red-500 transition"><span class="lang-ta">படங்கள்</span><span class="lang-en">Films</span></a></li>
+            <li><a href="creators.html" class="hover:text-red-500 transition"><span class="lang-ta">கலைஞர்கள்</span><span class="lang-en">Creators</span></a></li>
+            <li><a href="about.html" class="hover:text-red-500 transition"><span class="lang-ta">பற்றி</span><span class="lang-en">About</span></a></li>
+        </ul>
+
+        <div class="flex items-center space-x-4">
+            <div class="flex bg-slate-800 p-1 rounded-full border border-slate-700 shadow-inner">
+                <button onclick="setLanguage('ta')" id="btn-ta" class="px-3 py-1 text-[9px] font-black rounded-full bg-red-600 transition-all">TAM</button>
+                <button onclick="setLanguage('en')" id="btn-en" class="px-3 py-1 text-[9px] font-black rounded-full text-slate-500 transition-all">ENG</button>
+            </div>
+            
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdl2wmwY3uWnkz3fT9DOB2QOnG36K5eahlmgFCG9RVRY5ox7Q/viewform?usp=dialog" target="_blank" class="bg-red-600 hover:bg-red-700 text-white px-5 py-2 rounded-full font-bold text-[10px] transition uppercase tracking-wider shadow-lg shadow-red-600/20">
+                <span class="lang-ta">பதிவேற்று</span><span class="lang-en">Upload Film</span>
+            </a>
+        </div>
+    </nav>
+
+    <header class="hero-gradient h-[90vh] flex flex-col items-center justify-center text-center px-6">
+        <h2 class="text-5xl md:text-8xl font-black mb-6 uppercase tracking-tighter leading-none">
+            <span class="lang-ta italic underline decoration-red-600 decoration-8 underline-offset-8">புதிய முகம்</span>
+            <span class="lang-en text-red-600 italic underline decoration-white decoration-8 underline-offset-8">THE NEW FACE</span>
+            <br>
+            <span class="lang-ta text-red-500 mt-4 block">இலங்கை சினிமா</span>
+            <span class="lang-en text-white mt-4 block text-4xl md:text-6xl">OF LANKAN CINEMA</span>
+        </h2>
+        
+        <p class="text-sm md:text-lg text-slate-300 max-w-2xl mb-12 font-medium leading-relaxed">
+            <span class="lang-ta">இலங்கையின் முதல் சுயாதீன திரைப்படத் தளம். உங்கள் திரைக்கதைகள் மற்றும் குறும்படங்களை உலகிற்கு அறிமுகப்படுத்துங்கள்.</span>
+            <span class="lang-en">Sri Lanka's first dedicated platform for independent cinema. Showcasing scripts, short films, and raw creative talent to the world.</span>
+        </p>
+
+        <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-6">
+            <a href="films.html" class="bg-white text-black px-12 py-4 rounded-full font-black hover:bg-red-600 hover:text-white transition-all transform hover:scale-105 shadow-2xl uppercase text-xs">
+                <span class="lang-ta">இப்போதே பார்</span><span class="lang-en">Explore Films</span>
+            </a>
+            <a href="https://wa.me/94721357697" target="_blank" class="border-2 border-white text-white px-12 py-4 rounded-full font-black hover:bg-white hover:text-black transition-all transform hover:scale-105 uppercase text-xs">
+                <span class="lang-ta">எம்முடன் இணை</span><span class="lang-en">Join Our Crew</span>
+            </a>
+        </div>
+    </header>
+
+    <footer class="py-12 text-center border-t border-slate-800 bg-slate-900/50">
+        <p class="text-slate-500 text-[10px] tracking-[0.3em] uppercase">© 2026 IndieLanka • Designed by Sankeerth for the Future of Film</p>
+    </footer>
+
+    <script>
+        function setLanguage(lang) {
+            const body = document.getElementById('main-body');
+            const btnTa = document.getElementById('btn-ta');
+            const btnEn = document.getElementById('btn-en');
+
+            if (lang === 'en') {
+                body.classList.add('show-en');
+                btnEn.classList.add('bg-red-600');
+                btnEn.classList.remove('text-slate-500');
+                btnTa.classList.remove('bg-red-600');
+                btnTa.classList.add('text-slate-500');
+            } else {
+                body.classList.remove('show-en');
+                btnTa.classList.add('bg-red-600');
+                btnTa.classList.remove('text-slate-500');
+                btnEn.classList.remove('bg-red-600');
+                btnEn.classList.add('text-slate-500');
+            }
+        }
+    </script>
+</body>
+</html>
